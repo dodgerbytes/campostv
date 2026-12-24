@@ -2,27 +2,30 @@
 
 A native SwiftUI player for Xtream providers. No accounts, no server, no analytics. It ships with no channels and no server addresses.
 
-- Xcode 16 or later, iOS 17 or later
+- Xcode 26 to upload (16 is enough to run it), iOS 17 or later
 - One dependency, fetched by Xcode: VLCKit 3.6.0 (about 780 MB to download), used only for formats AVPlayer can't open
 
 ## Status
 
-- Builds with no errors in Xcode 16.4, for the simulator and (unsigned) for real iPhones.
+- Builds with no errors in Xcode 26, for the simulator and (unsigned) for real iPhones.
 - In the iPhone simulator, the demo opens and plays an HLS stream and an MP4 with AVPlayer, and an MKV with VLCKit.
 - Sign-in, library, search, resume, next episode and reconnecting were tested against a fake provider.
 - **Not tested yet:** a real iPhone, a real provider, AirPlay, picture in picture, and rotation.
 
-## Put it on Adrian's iPhone
+## Put it on an iPhone with TestFlight
+
+Uses internal testing, so there's no beta review and no UDID. Needs Xcode 26 or later, because Apple rejects uploads from older versions.
 
 1. In Xcode: Integrate > Clone, and paste this repo's address. Open `CamposTV.xcodeproj` and wait for the package to download.
-2. Click the blue CamposTV icon > Signing & Capabilities, and pick your team. Change the bundle identifier if Xcode says it's taken.
-3. On developer.apple.com > Devices, register the iPhone identifier (UDID) Adrian sends you.
-4. Set the destination to Any iOS Device, then Product > Archive.
-5. Distribute App > the option for registered devices (ad hoc). Export, and send Adrian the .ipa. He installs it from his Mac with Apple Configurator, or in Finder by dragging it onto his iPhone.
+2. Click the blue CamposTV icon > Signing & Capabilities, and pick your team. Change the bundle identifier to one of your own.
+3. In App Store Connect: Apps > + > New App. Choose iOS and that bundle identifier. The name must be unique on the App Store, so add a word if CamposTV is taken.
+4. In Xcode, set the destination to Any iOS Device, then Product > Archive > Distribute App > TestFlight Internal Only.
+5. When the build finishes processing, answer the encryption question. VLCKit includes its own TLS code.
+6. In the app's TestFlight tab, add an **internal** group, then add the tester and the build. Don't use an external group, because that goes through Apple's review.
 
-It works until the provisioning profile expires, one year at most.
+Each build lasts 90 days. For another one, raise the build number (Current Project Version) and repeat steps 4 to 6.
 
-TestFlight also works: add him as a user on your App Store Connect team and use **internal** testing. No beta review, but each build lasts 90 days. External testers and the App Store both go through review.
+**Without TestFlight:** register the iPhone's UDID on developer.apple.com, archive, and distribute to registered devices (ad hoc). That lasts up to a year.
 
 Want to look first? Press Run with any iPhone simulator and choose "Look Around with a Demo". No login needed. It plays Apple's public test stream.
 
@@ -30,7 +33,7 @@ Check on a real phone: demo video, a live channel, an MP4 movie, an MKV movie, r
 
 ## Cloud build
 
-Every push builds the app on a GitHub Mac and takes demo screenshots (see the `screenshots` branch). In a private repo this uses the monthly Actions allowance.
+Every push builds the app on a GitHub Mac and takes demo screenshots (see the `screenshots` branch).
 
 ## Before any public release
 
