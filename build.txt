@@ -1,0 +1,400 @@
+/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver CamposTV normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CamposTV -Onone -enforce-exclusivity\=checked @/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/campostv/campostv/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/campostv/campostv/build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-generated-files.hmap -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-own-target-headers.hmap -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV-cf311b4de4700e82c45656dd7ecdee21-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-project-headers.hmap -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV-Swift.h -working-directory /Users/runner/work/campostv/campostv -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_stddef-3QIN0EEIH3JFJ779U5E1VDQ6Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_stdbool-1HNTT1GFWF0X6GOZ76INZNPKN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_SwiftConcurrencyShims-807QEZJ90INZ8Y1YRLXIOWGVD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/DeveloperToolsSupport-8AAENI3M1I21J6IW3KBW7IGAK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_stdarg-4E82PPP8ATF5BZFLNUDVNSVYQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_AvailabilityInternal-8AOQ3XQX8X9W8T7NKOPEUKTG0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/SwiftShims-BGIJ2ZP5ZF745N76ZCMEOM0GS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/ptrauth-DF5GJREX3TTA6Y1SGYTLMD8QN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_float-224C52ZGXC467I58H4OIU10AX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/ptrcheck-4BZHGQV2G0FHEMWO6D823ASMW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_DarwinFoundation1-LZFP3GEVVUH5897ICA8CC5S1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_DarwinFoundation2-AODVCCCYDVBU3N4V9HWAT2CD1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_limits-3ZAFH0CJ4W1OAJTVDL9DFYGCJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_stdint-EFHNETSOKV5TF7DU4PPR8LYO5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/sys_types-42TFX6A99038YK4J5MEQJ1DQP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_tgmath-9DL0RYIT0IA4XN5ARZ99GOXLE.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling VLCKit.swift (in target 'VLCKitSPM' from project 'vlckit-spm')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_stdatomic-6KLLDVSPS4G9E9K6CT9IYESPA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_intrinsics-309QLMOJQDBHPGBQ5DOHR9V1L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_DarwinFoundation3-3C32FRPFP9BDUG1GOYSGVJ3AN.pcm
+
+SwiftDriver\ Compilation VLCKitSPM normal arm64 com.apple.xcode.tools.swift.compiler (in target 'VLCKitSPM' from project 'vlckit-spm')
+    cd /Users/runner/work/campostv/campostv/CamposTV.xcodeproj
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name VLCKitSPM -Onone -enforce-exclusivity\=checked @/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios12.0-simulator -g -module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/campostv/campostv/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/campostv/campostv/build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM_const_extract_protocols.json -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM-Swift.h -working-directory /Users/runner/work/campostv/campostv/CamposTV.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/_Builtin_inttypes-BOKU0HU8OO7DDRENC68Q2LJO7.pcm
+
+Ld /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/VLCKitSPM.o normal (in target 'VLCKitSPM' from project 'vlckit-spm')
+    cd /Users/runner/work/campostv/campostv/build/SourcePackages/checkouts/vlckit-spm
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios12.0-simulator -r -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -w -L/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM.swiftmodule @/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM-linker-args.resp -o /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/VLCKitSPM.o
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Darwin-3NQ8GZP4KJ5GXAB5LMIQCIKRV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/simd-CUUA9DIKYCH66K90GLZK6QQ2R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/ObjectiveC-1H9YMJEVUVGBQ3I5Q3QKG8NNJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/MachO-66E9OKBMHK7A9I02NZPW93K5E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/os_object-6HT0JRHZIX19BHK6QSREJJRWP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/os_workgroup-B56ZS9WIOP0OITD12ATPI101Z.pcm
+
+ExtractAppIntentsMetadata (in target 'VLCKitSPM' from project 'vlckit-spm')
+    cd /Users/runner/work/campostv/campostv/build/SourcePackages/checkouts/vlckit-spm
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.2q8KaW/Metal.xctoolchain --module-name VLCKitSPM --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --xcode-version 17C529 --platform-family iOS --deployment-target 12.0 --bundle-identifier vlckit-spm.VLCKitSPM --output /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/VLCKitSPM.appintents --target-triple arm64-apple-ios12.0-simulator --binary-file /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/VLCKitSPM.o --dependency-file /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM_dependency_info.dat --stringsdata-file /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM.SwiftFileList --metadata-file-list /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/VLCKitSPM.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/VLCKitSPM.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM.SwiftConstValuesFileList --force --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 02:46:38.838 appintentsmetadataprocessor[4095:15784] Starting appintentsmetadataprocessor export
+2026-12-25 02:46:39.035 appintentsmetadataprocessor[4095:15784] Extracted no relevant App Intents symbols, skipping writing output
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Spatial-D1AS54UF3CDT0NLJURVOL2S41.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Dispatch-76TEH6490ECOCW3RGE166H81C.pcm
+
+RegisterExecutionPolicyException /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/VLCKitSPM.o (in target 'VLCKitSPM' from project 'vlckit-spm')
+    cd /Users/runner/work/campostv/campostv/build/SourcePackages/checkouts/vlckit-spm
+    builtin-RegisterExecutionPolicyException /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/VLCKitSPM.o
+
+CpResource /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/PrivacyInfo.xcprivacy /Users/runner/work/campostv/campostv/CamposTV/Resources/PrivacyInfo.xcprivacy (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/campostv/campostv/CamposTV/Resources/PrivacyInfo.xcprivacy /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app
+
+Ld /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/__preview.dylib normal (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -install_name @rpath/CamposTV.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV_dependency_info.dat -o /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/__preview.dylib
+
+CpResource /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Holidays.json /Users/runner/work/campostv/campostv/CamposTV/Resources/Holidays.json (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/campostv/campostv/CamposTV/Resources/Holidays.json /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreFoundation-8P3KYGIFRUKOOT5EYO9ZR3S8G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/XPC-4G49FTO5QXZ8SJMTOVJ8WV978.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/dnssd-F4ZCZL1ZGPXYPZJKU9PPV9RH8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/os-CWBH3OKCGGD0TQ8OEH60VJ8W6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreGraphics-4BNLR34M9UKDDJTG477HWK2YS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreAudioTypes-3E07RN58RA1SB5LLR4OXJBVF2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CFNetwork-49T8UQW1DXRB66CQR1J3J2AX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreAudio-DEPJVPNU6HFXWIB99V2QU5ZWR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/ImageIO-B92LJ4OQLRIFCEFIWFN2HTETJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreText-CTVVBK5SFMVAQ1X9BW7CVPB0Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Security-E8YEBKYCLJFCBYZS2M0LEAD3G.pcm
+
+Copy /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Frameworks/MobileVLCKit.framework /Users/runner/work/campostv/campostv/build/SourcePackages/artifacts/vlckit-spm/VLCKit-all/VLCKit-all.xcframework/ios-arm64_i386_x86_64-simulator/MobileVLCKit.framework (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks -remove-static-executable /Users/runner/work/campostv/campostv/build/SourcePackages/artifacts/vlckit-spm/VLCKit-all/VLCKit-all.xcframework/ios-arm64_i386_x86_64-simulator/MobileVLCKit.framework /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Frameworks
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Foundation-D8DEULA8194FEIQEWS0AKXBQZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/UIUtilities-BXBQBUNOT7E88FRX0KFL8XZSF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Network-CYRCMDPCMGUKIYGVEEYM0A10D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/FileProvider-QHTQ9PJCDOHSYQ1O6S9N7CG6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreTransferable-76IDCKL2OPDCBBIPZVH6BONMR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreData-4IEZKSBOLAKI8CKZ11SZUITTC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreMIDI-EWBOAJUPAEBKNB8QMLXZ9ALXU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/UserNotifications-C06TW6OKM4OVHQ5S4DSFQOULZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/DataDetection-BJY4JU8OF7KAZWOF8I64U24UM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/AudioToolbox-4DIPXI4HIYKTRPF6GPFS82HVA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/OpenGLES-2DGDFREWFIPLTI19AN0I89HEC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/UniformTypeIdentifiers-DDWCPZT53O20PXJU1CPPBLE8G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Symbols-6NW9SV4S0NF7AHU33HP9YGMOL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/AVRouting-5N8IKFYKVA065503ELBJTD1YV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/OSLog-D86ZQ47WJWRP80E1Q71MU7XOT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Accessibility-CNCFFKIZ29HWEXM7L7I2E62DW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/IOSurface-5UF9QYTXV8RBK1I9ZB68SJ1RF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Metal-E24N4BU59C2LUN5ZR2WOMWGSS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreVideo-1ZNCOTPQVQS681I6R8YRF20IZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreImage-9U133Z4UT36PVCMNLRSDOFY0V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/CoreMedia-8X5BWJV00IW4A3XTHV70BBCYF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/QuartzCore-184WSXCYMZQDW7N1JRNQXAQL9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/MediaToolbox-DOSBWRDGD8BY5D7KDNH7VV2TL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/AVFAudio-D533M3ES47OSCEBEZ35RG1KHG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/UIKit-DKZXY48R6JMOZL3UNAQ2BL40G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/SwiftUICore-BLJELMATDHC8UYQTTP8T88XUM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/AVFoundation-DIC2AL1BM9SWJFT5WXPCLEC2Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/AVKit-BAFU9409S7HTALG3T8USVC1OF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/MobileVLCKit-76IQBJ2QI4QDP68M1LJ5V3RG7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/SwiftUI-CKAMIY938U19SME60J9RW8C2N.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ CamposTV (in target 'CamposTV' from project 'CamposTV')
+
+EmitSwiftModule normal arm64 (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 Compiling\ HomeView.swift,\ LiveView.swift,\ Parts.swift,\ PlayerScreen.swift,\ RootView.swift,\ SearchView.swift,\ ServiceView.swift,\ SettingsView.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/HomeView.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/LiveView.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/Parts.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/PlayerScreen.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/RootView.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/SearchView.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/ServiceView.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/SettingsView.swift /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'CamposTV' from project 'CamposTV')
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/HomeView.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/LiveView.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/Parts.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/PlayerScreen.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/RootView.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/SearchView.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/ServiceView.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/SettingsView.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 Compiling\ AppModel.swift,\ CamposTVApp.swift,\ Pictures.swift,\ Storage.swift,\ Demo.swift,\ Holidays.swift,\ Language.swift,\ Library.swift,\ Models.swift,\ Regex.swift /Users/runner/work/campostv/campostv/CamposTV/App/AppModel.swift /Users/runner/work/campostv/campostv/CamposTV/App/CamposTVApp.swift /Users/runner/work/campostv/campostv/CamposTV/App/Pictures.swift /Users/runner/work/campostv/campostv/CamposTV/App/Storage.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Demo.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Holidays.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Language.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Library.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Models.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Regex.swift (in target 'CamposTV' from project 'CamposTV')
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/App/AppModel.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/App/CamposTVApp.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/App/Pictures.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/App/Storage.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Demo.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Holidays.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Language.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Library.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Models.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Regex.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for CamposTV (in target 'CamposTV' from project 'CamposTV')
+
+SwiftDriver\ Compilation\ Requirements CamposTV normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CamposTV -Onone -enforce-exclusivity\=checked @/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/campostv/campostv/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/campostv/campostv/build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-generated-files.hmap -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-own-target-headers.hmap -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV-cf311b4de4700e82c45656dd7ecdee21-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-project-headers.hmap -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV-Swift.h -working-directory /Users/runner/work/campostv/campostv -experimental-emit-module-separately -disable-cmo
+
+LinkAssetCatalog /Users/runner/work/campostv/campostv/CamposTV/Resources/Assets.xcassets (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-linkAssetCatalog --thinned /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app --plist-output /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/AppIcon60x60@2x.png (in target 'CamposTV' from project 'CamposTV')
+note: Emplaced /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/AppIcon76x76@2x~ipad.png (in target 'CamposTV' from project 'CamposTV')
+note: Emplaced /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Assets.car (in target 'CamposTV' from project 'CamposTV')
+
+SwiftCompile normal arm64 Compiling\ Saved.swift,\ Services.swift,\ TitleCleaner.swift,\ Trending.swift,\ Xtream.swift,\ Engines.swift,\ PlayerModel.swift,\ BrowseView.swift,\ DetailView.swift,\ HolidayView.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Saved.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Services.swift /Users/runner/work/campostv/campostv/CamposTV/Core/TitleCleaner.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Trending.swift /Users/runner/work/campostv/campostv/CamposTV/Core/Xtream.swift /Users/runner/work/campostv/campostv/CamposTV/Player/Engines.swift /Users/runner/work/campostv/campostv/CamposTV/Player/PlayerModel.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/BrowseView.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/DetailView.swift /Users/runner/work/campostv/campostv/CamposTV/Screens/HolidayView.swift (in target 'CamposTV' from project 'CamposTV')
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Saved.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Services.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/TitleCleaner.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Trending.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Core/Xtream.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Player/Engines.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Player/PlayerModel.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/BrowseView.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/DetailView.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftCompile normal arm64 /Users/runner/work/campostv/campostv/CamposTV/Screens/HolidayView.swift (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources/CamposTV-Swift.h /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV-Swift.h (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV-Swift.h -o /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources/CamposTV-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling AppModel.swift, CamposTVApp.swift, Pictures.swift, Storage.swift, Demo.swift, Holidays.swift, Language.swift, Library.swift, Models.swift, Regex.swift (in target 'CamposTV' from project 'CamposTV')
+
+Copy /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftmodule (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftmodule /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftdoc (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftdoc /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.abi.json (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.abi.json /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftsourceinfo (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftsourceinfo /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+ProcessInfoPlistFile /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Info.plist /Users/runner/work/campostv/campostv/Info.plist (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-infoPlistUtility /Users/runner/work/campostv/campostv/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Frameworks/MobileVLCKit.framework -o /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Compiling HomeView.swift, LiveView.swift, Parts.swift, PlayerScreen.swift, RootView.swift, SearchView.swift, ServiceView.swift, SettingsView.swift, GeneratedAssetSymbols.swift (in target 'CamposTV' from project 'CamposTV')
+
+SwiftDriverJobDiscovery normal arm64 Compiling Saved.swift, Services.swift, TitleCleaner.swift, Trending.swift, Xtream.swift, Engines.swift, PlayerModel.swift, BrowseView.swift, DetailView.swift, HolidayView.swift (in target 'CamposTV' from project 'CamposTV')
+
+SwiftDriver\ Compilation CamposTV normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CamposTV -Onone -enforce-exclusivity\=checked @/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/campostv/campostv/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -F /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/campostv/campostv/build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/campostv/campostv/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/campostv/campostv/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-generated-files.hmap -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-own-target-headers.hmap -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV-cf311b4de4700e82c45656dd7ecdee21-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-project-headers.hmap -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV-Swift.h -working-directory /Users/runner/work/campostv/campostv -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/CamposTV.debug.dylib normal (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.LinkFileList -install_name @rpath/CamposTV.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.swiftmodule @/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV-linker-args.resp -Wl,-no_warn_duplicate_libraries -liconv -framework QuartzCore -framework CoreText -framework AVFoundation -framework Security -framework CFNetwork -framework AudioToolbox -framework OpenGLES -framework CoreGraphics -framework VideoToolbox -framework CoreMedia -lc++ -lxml2 -lz -lbz2 -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework MobileVLCKit -o /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/CamposTV.debug.dylib -Xlinker -add_ast_path -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM.swiftmodule @/Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/vlckit-spm.build/Debug-iphonesimulator/VLCKitSPM.build/Objects-normal/arm64/VLCKitSPM-linker-args.resp
+
+ConstructStubExecutorLinkFileList /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-ExecutorLinkFileList-normal-arm64.txt (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    construct-stub-executor-link-file-list /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/CamposTV.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'CamposTV' from project 'CamposTV')
+
+Ld /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/CamposTV normal (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -F/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/CamposTV.debug.dylib -o /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/CamposTV
+
+CopySwiftLibs /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/CamposTV.debug.dylib --scan-folder /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Frameworks --scan-folder /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/PlugIns --scan-folder /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/SystemExtensions --scan-folder /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.2q8KaW/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.2q8KaW/Metal.xctoolchain --module-name CamposTV --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --xcode-version 17C529 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.adrian.campostv.ios --output /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/CamposTV --dependency-file /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV_dependency_info.dat --stringsdata-file /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.SwiftFileList --metadata-file-list /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/Objects-normal/arm64/CamposTV.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 02:46:51.670 appintentsmetadataprocessor[4329:16453] Starting appintentsmetadataprocessor export
+2026-12-25 02:46:51.674 appintentsmetadataprocessor[4329:16453] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Info.plist --temp-dir-path /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/ssu --bundle-id com.adrian.campostv.ios --product-path /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app --extracted-metadata-path /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app/Metadata.appintents --metadata-file-list /Users/runner/work/campostv/campostv/build/Build/Intermediates.noindex/CamposTV.build/Debug-iphonesimulator/CamposTV.build/CamposTV.DependencyMetadataFileList --archive-ssu-assets
+2026-12-25 02:46:51.724 appintentsnltrainingprocessor[4330:16454] Parsing options for appintentsnltrainingprocessor
+2026-12-25 02:46:51.727 appintentsnltrainingprocessor[4330:16454] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-RegisterExecutionPolicyException /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app
+
+Validate /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    builtin-validationUtility /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app (in target 'CamposTV' from project 'CamposTV')
+    cd /Users/runner/work/campostv/campostv
+    /usr/bin/touch -c /Users/runner/work/campostv/campostv/build/Build/Products/Debug-iphonesimulator/CamposTV.app
+
+** BUILD SUCCEEDED **
+
