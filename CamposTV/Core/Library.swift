@@ -40,6 +40,7 @@ struct Library {
     private var byTMDB: [String: Entry] = [:]
     private var channelIndex: [Int: Channel] = [:]
     private var channelWords: [Int: String] = [:]
+    private var channelKeys: [Int: String] = [:]   // the same names with no spaces, for "fox11"
 
     static let adult = RX("\\b(xxx|adults?|porn\\w*|18\\s*\\+|\\+\\s*18)\\b|18\\+", ignoreCase: true)
     static func adultCategories(_ c: Catalog) -> Set<String> { Set(c.categories.filter { adult.test($0.name) }.map(\.id)) }
@@ -56,7 +57,8 @@ struct Library {
         for ch in channels {
             channelIndex[ch.id] = ch
             let s = Locals.station(ch)
-            channelWords[ch.id] = (ch.name + " " + ch.raw + " " + (s.map { $0.name + " " + $0.call } ?? "")).lowercased()
+            channelWords[ch.id] = (ch.name + " " + ch.raw + " " + (s.map { "\($0.name) \($0.call) channel \($0.number)" } ?? "")).lowercased()
+            channelKeys[ch.id] = TitleCleaner.key((channelWords[ch.id] ?? "").precomposedStringWithCompatibilityMapping)
         }
         for e in movies + series {
             index[e.key] = e
@@ -147,7 +149,13 @@ struct Library {
         }
         // Every word must appear in the provider's full original name, so call letters work.
         let words = text.lowercased().split { !($0.isLetter || $0.isNumber) }.map(String.init)
-        func hit(_ c: Channel) -> Bool { !words.isEmpty && words.allSatisfy { channelWords[c.id]?.contains($0) ?? false } }
+        var loose = false
+        func hit(_ c: Channel) -> Bool {
+            if loose { return channelKeys[c.id]?.contains(k) ?? false }
+            return !words.isEmpty && words.allSatisfy { channelWords[c.id]?.contains($0) ?? false }
+        }
+        // Nothing found: ignore the spaces, so "fox11" and "K T T V" work too.
+        if k.count >= 4, !channels.contains(where: hit) { loose = true }
         var out = Results(), seen = Set<Int>()
         for s in locals {
             let f = s.feeds.filter(hit)
@@ -167,7 +175,7 @@ struct Library {
         for c in channels where !saved.localRemove.contains(c.id) {
             let s = Locals.station(c)
             if s == nil, !saved.localAdd.contains(c.id) { continue }
-            groups[s?.call ?? "x\(c.id)", default: LocalStation(name: s?.name ?? c.name, number: s?.number ?? 900, feeds: [])].feeds.append(c)
+            groups[s?.call ?? "x\(c.id)", default: LocalStation(name: s?.title ?? c.name, number: s?.number ?? 900, feeds: [])].feeds.append(c)
         }
         locals = groups.values.map { s in
             var s = s
@@ -179,7 +187,9 @@ struct Library {
 
 /// Local stations (Los Angeles). A call sign is proof; a network name only counts next to "Los Angeles".
 enum Locals {
-    struct Station { var number: Int; var name: String; var call: String; var network: RX?; var sign: RX }
+    struct Station { var number: Int; var name: String; var call: String; var network: RX?; var sign: RX
+        /// "FOX 11 (KTTV)", or just "KTLA 5" when the name already has the call letters.
+        var title: String { name.contains(call) ? name : "\(name) (\(call))" } }
     static let all: [Station] = [
         (2, "CBS 2", "KCBS", "\\bcbs\\b"), (4, "NBC 4", "KNBC", "\\bnbc\\b"), (5, "KTLA 5", "KTLA", "\\bcw\\b"), (7, "ABC 7", "KABC", "\\babc\\b"),
         (9, "KCAL 9", "KCAL", nil), (11, "FOX 11", "KTTV", "\\bfox\\b"), (13, "FOX 11 Plus 13", "KCOP", "my\\s?network"), (22, "KWHY 22", "KWHY", nil),
